@@ -1,0 +1,7 @@
+Car 101 Toyota Corolla 15000 0 5
+Car 102 Honda Civic 17000 0 5
+Bike 201 Yamaha R15 19000 0 155
+Bike 202 Kawasaki Ninja 10000 0 400
+Truck 301 Volvo FH16 30000 0 18.000000
+Car 103 Mazda Axela 20000 0 5
+Car 104 Mazda Cx5 18000 0 5
